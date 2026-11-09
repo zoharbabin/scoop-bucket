@@ -1,15 +1,15 @@
 {
-    "version": "1.50.4",
+    "version": "1.51.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.50.4/web-researcher-mcp_1.50.4_windows_amd64.zip",
+            "url": "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.51.0/web-researcher-mcp_1.51.0_windows_amd64.zip",
             "bin": [
                 "web-researcher-mcp.exe"
             ],
-            "hash": "04ed04f4982ce639f674ea60bdeb9f364b859d198764f638e4d5e28188537526"
+            "hash": "60f5baf5b3dbce8b68585a4df3eaae198f2e2663fdc18fcebe36ef9588597a5e"
         }
     },
     "homepage": "https://github.com/zoharbabin/web-researcher-mcp",
     "license": "MIT",
-    "description": "Your AI research assistant that cites real sources and stays honest"
+    "description": "Search the web and primary sources, read pages behind your logins, verify citations. Runs locally."
 }
