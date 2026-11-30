@@ -1,12 +1,12 @@
 {
-    "version": "1.51.1",
+    "version": "1.52.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.51.1/web-researcher-mcp_1.51.1_windows_amd64.zip",
+            "url": "https://github.com/zoharbabin/web-researcher-mcp/releases/download/v1.52.0/web-researcher-mcp_1.52.0_windows_amd64.zip",
             "bin": [
                 "web-researcher-mcp.exe"
             ],
-            "hash": "386dc8a2098c470896506596aa3fe5e5ef2a57de33edb236de6db7a42ac2654a"
+            "hash": "edf5a479fcc69b17313c96f46353c5b6fae20769372987a5bdcf8253a4314672"
         }
     },
     "homepage": "https://github.com/zoharbabin/web-researcher-mcp",
